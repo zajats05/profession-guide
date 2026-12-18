@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знакомство с профессией</title>
+  <meta name="description" content="Интерактивный путеводитель по трём направлениям сестринского дела: рентгенолаборант, операционная медсестра, медсестра анестезиологии и реаниматологии.">
+  <meta name="theme-color" content="#F5F1E8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313202B'/%3E%3Cpath d='M4 17h6l3-8 5 14 3-6h7' fill='none' stroke='%23F5F1E8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/onest-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/playfair-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .startup-help {
+      max-width: 760px;
+      margin: 56px auto;
+      padding: 28px;
+      border: 1px solid #d6cfbf;
+      border-radius: 18px;
+      background: #f5f1e8;
+      color: #13202b;
+      font: 16px/1.55 system-ui, sans-serif;
+    }
+    .startup-help h1 {
+      margin: 0 0 12px;
+      font: 700 30px/1.15 Georgia, serif;
+    }
+    .startup-help p + p {
+      margin-top: 12px;
+    }
+    @media (max-width: 820px) {
+      .startup-help {
+        margin: 28px 20px;
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#/" id="skip-link">Перейти к содержанию</a>
+
+  <header class="site-head">
+    <div class="wrap site-head-in">
+      <a class="brand" href="#/" aria-label="Знакомство с профессией — на главную">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="currentColor"/>
+          <path d="M4 17h6l3-8 5 14 3-6h7" fill="none" stroke="#F5F1E8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Знакомство с&nbsp;профессией</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#/directions" data-nav="directions" class="nav-link nav-wide">Направления</a>
+        <a href="#/compare" data-nav="compare" class="nav-link nav-wide">Сравнение</a>
+        <a href="#/test" data-nav="test" class="nav-link nav-cta">Пройти тест</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="startup-help">
+      <h1>Приложение ещё не загрузилось</h1>
+      <p>Если это сообщение осталось на экране, проверьте, что папка <strong>assets</strong> находится рядом с файлом <strong>index.html</strong>, и в браузере включён JavaScript.</p>
+      <p>Для публикации на GitHub загрузите вместе с <strong>index.html</strong> всю папку <strong>assets</strong>. Инструкция есть в README проекта.</p>
+    </div>
+    <noscript>
+      <div class="startup-help">
+        <h1>Включите JavaScript</h1>
+        <p>Приложение использует JavaScript для интерактивной навигации, теста и карточек профессий.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-foot" id="site-foot"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
